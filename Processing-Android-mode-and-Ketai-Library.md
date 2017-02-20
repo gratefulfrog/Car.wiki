@@ -11,7 +11,7 @@ First create an emulator , using the Android AVD Manager: Mine is Android 6.0 pl
 
 Then, start it up. Wait for it to be fully up and running!
 
-Then, use the menu Sketch/Run in Emulator.
+Then, use the menu `Sketch/Run in Emulator`.
 
 ## Library Problems
 It seems that in processing 3.3 there is an issue with the library manager that means that contributed libraries don't show up as installed, even though they are physically present in the sketchbook/libraries folder.
