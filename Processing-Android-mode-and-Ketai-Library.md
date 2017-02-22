@@ -56,7 +56,7 @@ I have been working through most of the examples in `Rapid Android Development` 
 * but switching cameras or other stuff seems to cause x,y width, height problems.. may be a Ketai issue?
 
 ## Peer to Peer Networking and Bluetooth
-* 
+* WiFi client/server example works fine if the wifi network allows you to open ports! (Test_12_Wifi*)
 
 
 ## Outstanding failures
