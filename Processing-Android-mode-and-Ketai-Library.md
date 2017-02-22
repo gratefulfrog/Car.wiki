@@ -40,3 +40,4 @@ I have been working through most of the examples in `Rapid Android Development` 
 
 ## Outstanding failures
 * The `Significant Motion` sensor seems to be broken - or maybe my motions are simply insignificant ?
+* using the `KetaiCamera` there seems to be some issue of width, height parameters not working right and causing the whole thing to crash.  The basic app works, but that's all.
