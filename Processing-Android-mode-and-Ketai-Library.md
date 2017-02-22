@@ -16,7 +16,24 @@ Then, use the menu `Sketch/Run in Emulator`.
 ## Library Problems
 It seems that in processing 3.3 there is an issue with the library manager that means that contributed libraries don't show up as installed, even though they are physically present in the sketchbook/libraries folder.
 
-The work around is to "add file" and add the library's .jar file to the sketch.  In Android mode, this is put in the 'Code' folder.
+The issue is that the ketai installer creates a folder with the name `Ketai` , i.e. leading uppercase, but installs a jar file named `ketai.jar`, all lowercase. Processing cannot cope with this difference, on Linux at least.
+
+The solution is to change the name of the folder in which `ketai` is installed to EXACTLY match the name of the `ketai.jar` file. In my case, I change the name of the folder to `ketai` (all lowercase) which matches the jar file name work around is to "add file" and add the library's .jar file to the sketch.  In Android mode, this is put in the 'Code' folder.
 
 ## Screen Issues
-It seems that a call to `fullScreen()` is mandatory within `void setup()` 
+It seems that a call to `fullScreen()` is mandatory and that calls to `orientation`  can somehow cause a crash.
+
+The solution is to extract all those calls from within `void setup()` and mut them in the definition of `void settings()` as per
+
+```
+public void settings(){
+  fullScreen();  // must be the first call
+  orientation(LANDSCAPE);  // orientation(PORTRAIT)
+}
+void setup(){
+  // other stuff here
+}
+``` 
+
+# Working code
+I have been working through most of the examples in `Rapid Android Development` by Daniel Sauter.  My working code (for Nexus 4) can be found in this repo: https://github.com/gratefulfrog/ProcessingAndroidMode
