@@ -53,7 +53,11 @@ I have been working through most of the examples in `Rapid Android Development` 
 
 ## Cameras
 * basic usage seems ok,
-* bu switching cameras or other stuff seems to cause x,y width, height problems.. may be a Ketai issue?
+* but switching cameras or other stuff seems to cause x,y width, height problems.. may be a Ketai issue?
+
+## Peer to Peer Networking and Bluetooth
+* 
+
 
 ## Outstanding failures
 * The `Significant Motion` sensor seems to be broken - or maybe my motions are simply insignificant ?
