@@ -37,3 +37,6 @@ void setup(){
 
 # Working code
 I have been working through most of the examples in `Rapid Android Development` by Daniel Sauter.  My working code (for Nexus 4) can be found in this repo: https://github.com/gratefulfrog/ProcessingAndroidMode
+
+## Outstanding failures
+* The `Significant Motion` sensor seems to be broken - or maybe my motions are simply insignificant ?
