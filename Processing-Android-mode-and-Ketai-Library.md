@@ -38,6 +38,23 @@ void setup(){
 # Working code
 I have been working through most of the examples in `Rapid Android Development` by Daniel Sauter.  My working code (for Nexus 4) can be found in this repo: https://github.com/gratefulfrog/ProcessingAndroidMode
 
+## Basics
+* all good!
+
+## Touch Screen
+* all good!
+
+## Sensors
+* all good!
+
+## Location
+* mostly worked,
+* didn't get bearing to work, but didn't try very hard...
+
+## Cameras
+* basic usage seems ok,
+* bu switching cameras or other stuff seems to cause x,y width, height problems.. may be a Ketai issue?
+
 ## Outstanding failures
 * The `Significant Motion` sensor seems to be broken - or maybe my motions are simply insignificant ?
 * using the `KetaiCamera` there seems to be some issue of width, height parameters not working right and causing the whole thing to crash.  The basic app works, but that's all.
