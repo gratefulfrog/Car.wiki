@@ -56,8 +56,11 @@ I have been working through most of the examples in `Rapid Android Development` 
 * but switching cameras or other stuff seems to cause x,y width, height problems.. may be a Ketai issue?
 
 ## Peer to Peer Networking and Bluetooth
+### Wifi
 * WiFi client/server example works fine if the wifi network allows you to open ports! (Test_12_Wifi*)
 * Wifi shared whiteboard: works perfectly (Test_13_Wifi_Shared_Whiteboard)
+* Wifi shared balance-board (Test_14_Wifi_BalanceBoard): sort of works, but could only partially communicate between the Yezz and the Nexus. I did not explore why. 
+### Bluetooth
 
 
 ## Outstanding failures
