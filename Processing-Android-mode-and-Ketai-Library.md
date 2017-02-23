@@ -57,6 +57,7 @@ I have been working through most of the examples in `Rapid Android Development` 
 
 ## Peer to Peer Networking and Bluetooth
 * WiFi client/server example works fine if the wifi network allows you to open ports! (Test_12_Wifi*)
+* Wifi shared whiteboard: works perfectly (Test_13_Wifi_Shared_Whiteboard)
 
 
 ## Outstanding failures
