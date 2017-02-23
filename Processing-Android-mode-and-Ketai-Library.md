@@ -62,7 +62,15 @@ I have been working through most of the examples in `Rapid Android Development` 
 * Wifi shared balance-board (Test_14_Wifi_BalanceBoard): sort of works, but could only partially communicate between the Yezz and the Nexus. I did not explore why. 
 
 ### Bluetooth
-* 
+* Test_15_BT_Cursors_00 : works perfectly: To be noted 
+  * The function  `bt.getConnectedDeviceNames()`  
+    returns an `ArrayList of Strings` of the form `Toto(aa:bb:cc:dd:ee:ff)`  
+    To extract the name and address of each device:
+```
+  for (String device: devices){
+    String name     = split(device, '(')[0];
+    String address  = split(split(device, '(')[1],')')[0];
+```
 
 ## Outstanding failures
 * The `Significant Motion` sensor seems to be broken - or maybe my motions are simply insignificant ?
