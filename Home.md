@@ -22,3 +22,15 @@ When sent from the car to the command post:
 * `nnnnn` : are 5 characters representing a floating point number which may or may not include a single decimal point. This floating point would be the current value of the variable, or maybe the value returned buy the command executed.
 
 Fo this to work we need a clever way of indirectly getting and setting instance member variables. I would use my general indirectable class, currently being tested. 
+
+# Getting BT to work!
+Today, I can send from the Nexus 4 via bluetooth to the Linvor2 on SoftwareSerial (pins 2,3). The data is
+received and interpreted with no problem.
+
+However, I cannot see how to reply, yet.
+
+Code: Arduino/TestsAndOld/BTExperiments/
+* Arduiono:  BT_Display_incoming_arduino
+* Nexus: Test_15_BT_Cursor_send (from Test_15 which does send and recieve over BT using OSC messages)
+
+ 
