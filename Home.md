@@ -33,4 +33,10 @@ Code: Arduino/TestsAndOld/BTExperiments/
 * Arduiono:  BT_Display_incoming_arduino
 * Nexus: Test_15_BT_Cursor_send (from Test_15 which does send and recieve over BT using OSC messages)
 
+# Working bidirectional Bluetooth coms!
+Code: Arduino/TestsAndOld/BTExperiments/Working2DirectionalCom/
+* Arduiono:  ArduComTesterArduinoEcho  just reads from Serial and echos back at 115200.
+* Android: ArduComTesterProcessing a little gui sends 5 characters and reads what it gets back.
+
+
  
