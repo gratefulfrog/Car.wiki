@@ -3,7 +3,7 @@ I come back to the Ketai library after 3 years of absence and see that it is sti
 # Reference links:
 * [Keati Page](http://ketai.org/)
 * [Android Mode for Processing](http://android.processing.org/)
-* [Rapid Android Devt.](https://pragprog.com/book/dsproc/rapid-android-development): lots of stuff out of date, or simply wrong, but still useful as an overview/introduction. If only the code worked better...
+* [Rapid Android Devt.](https://www.mobileprocessing.org/): lots of stuff is out of date, or simply wrong, but still useful as an overview/introduction. If only the code worked better...
 
 # How to get it to work!
 ## Using the emulator
