@@ -10,13 +10,16 @@ Welcome to the Car wiki!
 * need a good sensor to locate the car relative to the track edges
 
 # Comms Protocol
+## Command post to Car
 I am thinking of sending 8 byte messages of the form: `cddnnnnn`
 When sent from command post to the car:
 * `c` : is one of s | g | x  meaning set | get | execute
 * `dd` : is two characters representing digits [0..9] these digits would be the index of the variable being set or get, or the ID of the command to execute
 * `nnnnn` : are 5 characters representing a floating point number which may or may not include a single decimal point. This floating point would be the value to be set, or maybe an argument to the command to execute.
 
-When sent from the car to the command post:
+## Car to Command post
+When the car sends to the command post, a 9 byte message of the form `bcddnnnnn`
+* `b` is one of G | E meaning Good or Error,
 * `c` : is one of s | g | x  meaning set | get | execute
 * `dd` : is two characters representing digits [0..9] these digits would be the index of the variable being set or get, or the ID of the command to execute
 * `nnnnn` : are 5 characters representing a floating point number which may or may not include a single decimal point. This floating point would be the current value of the variable, or maybe the value returned buy the command executed.
