@@ -28,7 +28,7 @@ Just so everyone knows what's going on, the idea is to use a version of Lieven's
 * It's pretty solid, but I'm sorry to say, not quite perfect.
 
 # What next?
-* port my car control software (CarSimA) to Arduino/C++
+* Port my car control software (CarSimA) to Arduino/C++
 * Develop a monitoring and control app for Android
 * develop the code to run the webcam as a sensor.
 
