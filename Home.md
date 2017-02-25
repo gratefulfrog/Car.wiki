@@ -37,9 +37,11 @@ Code: Arduino/TestsAndOld/BTExperiments/
 * Nexus: Test_15_BT_Cursor_send (from Test_15 which does send and recieve over BT using OSC messages)
 
 # Working bidirectional Bluetooth coms!
+This code can reliably connect, and reconnect if connection lost. It seems like I managed to somehow get around all the quirks in Ketai. What a shame that it isn't better....
+
 Code: Arduino/TestsAndOld/BTExperiments/Working2DirectionalCom/
-* Arduiono:  ArduComTesterArduinoEcho  just reads from Serial and echos back at 115200.
-* Android: ArduComTesterProcessing a little gui sends 5 characters and reads what it gets back.
+* Arduiono:  CarComTesterEchoLed:  just reads from Serial and echos back at 115200, if the incoming[1] == '1' turns on led, otherwise turns it off
+* Android: CarProtocolTester a little gui sends 8 characters and reads what it gets back, doesn't check all errors but vibrates if it finds one.
 
 
  
