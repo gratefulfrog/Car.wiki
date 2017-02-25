@@ -43,5 +43,17 @@ Code: Arduino/TestsAndOld/BTExperiments/Working2DirectionalCom/
 * Arduiono:  CarComTesterEchoLed:  just reads from Serial and echos back at 115200, if the incoming[1] == '1' turns on led, otherwise turns it off
 * Android: CarProtocolTester a little gui sends 8 characters and reads what it gets back, doesn't check all errors but vibrates if it finds one.
 
+# Working Indirection from Android to Arduino!!
+The Android CarProtocolTester app can now perform all the indirection actions available on the arduino class Indirectable!  Not only that, but it is much much cooler than before!
+* get
+* set
+* addV
+* minusV
+* timesV
+* divV
+
+Code: Arduino/TestsAndOld/BTExperiments/Working2DirectionalCom/
+* Arduino: IndirectionTesterArduino
+* Android: CarProtocolTester
 
  
