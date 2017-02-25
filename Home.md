@@ -10,7 +10,7 @@ Welcome to the Car wiki!
 * need a good sensor to locate the car relative to the track edges; After extended discussion with SENSEI, it seems that a webcam is about all we have that will do it. Analysis consists of scanning UP the far left and right columns of pixel looking for the first non black pixel. That means we see the edge of the white line. Then we can use the same algos as in the CarSimM.
 
 # Communications
-Comms protocol, status, etc is describe on the [comms page](https://github.com/gratefulfrog/Car/wiki/Comms)
+Comms protocol, status, etc is described on the [comms page](https://github.com/gratefulfrog/Car/wiki/Comms).
 
 # The Bob-Tesla
 ## Steering
