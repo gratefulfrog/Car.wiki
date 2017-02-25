@@ -1,10 +1,10 @@
 Welcome to the Car wiki!
 
 # ToDo
-1. Done: create comms protocol: Assign, Query,Execute
-2. port processing code to Arduiono/C++
-3. implement [HC-06 Bluetooth coms](https://arduino-info.wikispaces.com/BlueTooth-HC05-HC06-Modules-How-To  ) 
+2. port processing code to Arduino/C++
 4. Port or implement on Android (cf. [Processing Android Mode](http://android.processing.org/) and [Ketai Library](http://ketai.org/))  As well as my notes on the usage of those tools on my page [Android-Ketai page](https://github.com/gratefulfrog/Car/wiki/Processing-Android-mode-and-Ketai-Library).
+1. Done: create comms protocol: Assign, Query,Execute
+3. Done: implement [HC-06 Bluetooth coms](https://arduino-info.wikispaces.com/BlueTooth-HC05-HC06-Modules-How-To  ) 
 
 # Issues
 * need a good sensor to locate the car relative to the track edges; After extended discussion with SENSEI, it seems that a webcam is about all we have that will do it. Analysis consists of scanning UP the far left and right columns of pixel looking for the first non black pixel. That means we see the edge of the white line. Then we can use the same algos as in the CarSimM.
