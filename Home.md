@@ -7,9 +7,10 @@ Welcome to the Car wiki!
 4. Port or implement on Android (cf. [Processing Android Mode](http://android.processing.org/) and [Ketai Library](http://ketai.org/))  As well as my notes on the usage of those tools on my page [Android-Ketai page](https://github.com/gratefulfrog/Car/wiki/Processing-Android-mode-and-Ketai-Library).
 
 # Issues
-* need a good sensor to locate the car relative to the track edges
+* need a good sensor to locate the car relative to the track edges; After extended discussion with SENSEI, it seems that a webcam is about all we have that will do it. Analysis consists of scanning UP the far left and right columns of pixel looking for the first non black pixel. That means we see the edge of the white line. Then we can use the same algos as in the CarSimM.
 
-# [Communications](https://github.com/gratefulfrog/Car/wiki/Comms)
+# Communications
+Comms protocol, status, etc is describe on the [comms page](https://github.com/gratefulfrog/Car/wiki/Comms)
 
 # The Bob-Tesla
 ## Steering
