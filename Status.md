@@ -24,7 +24,7 @@ Just so everyone knows what's going on, the idea is to use a version of Lieven's
 
 # So where am I now? (at home!!!)
 * I've developed a [comms protocol](comms) that will allow remote control and monitoring of the car
-* I've deployed that to an Android app that communicates via bluetooth to and Arduino.
+* I've deployed that to an Android app that communicates via bluetooth to the Arduino.
 * It's pretty solid, but I'm sorry to say, not quite perfect.
 
 # What next?
