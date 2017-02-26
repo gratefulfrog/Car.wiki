@@ -26,6 +26,7 @@ Just so everyone knows what's going on, the idea is to use a version of Lieven's
 * I've developed a [comms protocol](comms) that will allow remote control and monitoring of the car
 * I've deployed that to an Android app that communicates via bluetooth to the Arduino.
 * It's pretty solid, but I'm sorry to say, not quite perfect.
+* I developed a BobServo architecture in [ServoTest_00](https://github.com/gratefulfrog/Car/tree/master/Arduino/Tests_and_Old/ServoTest_00)
 
 # What next?
 * Port my car control software (CarSimA) to Arduino/C++
