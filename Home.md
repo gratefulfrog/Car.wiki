@@ -15,5 +15,11 @@ See the [status page](status) for details.
 # Communications
 Comms protocol, status, etc is described on the [comms page](Comms).
 
+# Servo Control
+I did some extensive work on encapsulating the servo functionalities in a set of classes.  The result is pretty good but there are some subtle issues regarding timing of sequential calls to set the servo angle.
+
+I partially resolved this by implementing both millisecond and microsecond delta time calls for updating the servo when using angular velocity to control it as per the Minorsky PID implementation. 
+
+This code is stable and is available [here](https://github.com/gratefulfrog/Car/tree/master/Arduino/Tests_and_Old/ServoTest_00). 
 # Le Car
 See the [Bob-Tesla page](BobTesla) for details.
