@@ -41,8 +41,8 @@ The Android CarProtocolTester app can now perform all the indirection actions av
 * timesV
 * divV
 
-Code: Arduino/TestsAndOld/BTExperiments/Working2DirectionalCom/
-* Arduino: IndirectionTesterArduino
-* Android: CarProtocolTester
+Updated Code: Now using a true Comms class, in Arduino/TestsAndOld/BTExperiments/Working2DirectionalCom/
+* Arduino: [IndirectionTesterArduino_02](https://github.com/gratefulfrog/Car/tree/master/Arduino/Tests_and_Old/BTExperiments/Working2DirectionalCom/IndirectionTesterArduino_02)
+* Android: [CarProtocolTester](https://github.com/gratefulfrog/Car/tree/master/Arduino/Tests_and_Old/BTExperiments/Working2DirectionalCom/CarProtocolTester)
 
  
