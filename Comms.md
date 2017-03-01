@@ -32,7 +32,7 @@ Code: Arduino/TestsAndOld/BTExperiments/Working2DirectionalCom/
 * Arduiono:  CarComTesterEchoLed:  just reads from Serial and echos back at 115200, if the incoming[1] == '1' turns on led, otherwise turns it off
 * Android: CarProtocolTester a little gui sends 8 characters and reads what it gets back, doesn't check all errors but vibrates if it finds one.
 
-# Working Indirection from Android to Arduino!!
+# Working First Indirection Architecture from Android to Arduino!!
 The Android CarProtocolTester app can now perform all the indirection actions available on the arduino class Indirectable!  Not only that, but it is much much cooler than before!
 * get
 * set
@@ -45,4 +45,8 @@ Updated Code: Now using a true Comms class, in Arduino/TestsAndOld/BTExperiments
 * Arduino: [IndirectionTesterArduino_02](https://github.com/gratefulfrog/Car/tree/master/Arduino/Tests_and_Old/BTExperiments/Working2DirectionalCom/IndirectionTesterArduino_02)
 * Android: [CarProtocolTester](https://github.com/gratefulfrog/Car/tree/master/Arduino/Tests_and_Old/BTExperiments/Working2DirectionalCom/CarProtocolTester)
 
+## Issues:
+* This indirection model is "too direct" because it provides direct access to the inidirectable variable, i.e. instance->set(var, val) with no room for checks on the set val. 
+* We need a more indirect version in which instance->set(var, val) does not do the assignment directly, but instead calls instance->VarSetMethod(val).
+* 2017 03 01: to be implemented  
  
