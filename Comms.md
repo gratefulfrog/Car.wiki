@@ -48,5 +48,6 @@ Updated Code: Now using a true Comms class, in Arduino/TestsAndOld/BTExperiments
 ## Issues:
 * This indirection model is "too direct" because it provides direct access to the inidirectable variable, i.e. instance->set(var, val) with no room for checks on the set val. 
 * We need a more indirect version in which instance->set(var, val) does not do the assignment directly, but instead calls instance->VarSetMethod(val).
+* From the perspective of ownership & responsibility, it makes sense that the class owning the variable should know how to set it, and no the variable itself. This is because the class has many parameters that must be coherent, so the variable can only be modified in function of those parameters, which are unknown to the variable itself. In the current, too direct or too naive model, the underlying assumption is that the variable would know all that it needs to be able update itself. Clearly, not right...
 * 2017 03 01: to be implemented  
  
