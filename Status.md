@@ -27,6 +27,10 @@ Just so everyone knows what's going on, the idea is to use a version of Lieven's
 * I've deployed that to an Android app that communicates via bluetooth to the Arduino.
 * It's pretty solid, but I'm sorry to say, not quite perfect.
 * I developed a BobServo architecture in [ServoTest_00](https://github.com/gratefulfrog/Car/tree/master/Arduino/Tests_and_Old/ServoTest_00)
+* I did a lot of stuff, and found that No PID is fine so most of the previously developed stuff is of no use...
+* current work: make a steerable car in the code:
+  * `Car/Arduino/CarMA/CarMA.ino`
+  * need to incorporate the time outs needed to control the servo into the servo class, and/or use micro second accumulation stepping
 
 # What next?
 * Port my car control software (CarSimA) to Arduino/C++
