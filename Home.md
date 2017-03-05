@@ -1,7 +1,10 @@
 Welcome to the Car wiki!
 
 # Status
-See the [status page](status) for details.
+
+Check it out! I can [drive like a blonde](https://youtu.be/xelwF6b5t9E)!
+
+See the [status page](status) for more details.
 
 # ToDo
 2. port processing code to Arduino/C++
