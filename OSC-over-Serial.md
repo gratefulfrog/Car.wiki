@@ -1,4 +1,4 @@
-OSC Messaging over Serial
+# Processing on [Linux over USB](https://github.com/gratefulfrog/Car/tree/master/Arduino/Tests_and_Old/OSCExperimants/SimpleOSCWriteToSerial) OSC Messaging over Serial
 
 Processing sends an OSC message.
 * device = new Serial(this, portName, 115200);
@@ -6,7 +6,10 @@ Processing sends an OSC message.
 * field values are added
 * sendSLIP(Message.getBytes()) // formats and sends over Serial device
 
-Arduino receives it and acts on it.
+# Processing on [Android over bluetooth](https://github.com/gratefulfrog/Car/tree/master/Arduino/Tests_and_Old/OSCExperimants/AndroidOSCWriteBluetooth)
+Using this same function, in a very primitive way, I was able to send OSC from Android via bluetooth to the same arduino code, simply replacing the USB serial connection by the BT module.
+
+# [Arduino code](https://github.com/gratefulfrog/Car/tree/master/Arduino/Tests_and_Old/OSCExperimants/ReceiveOSCSerial) to receives OSC and acts on its contents.
 * SLIPEncodedSerial SLIPSerial(Serial);
 * SLIPSerial.begin(115200);
 * message is read and dispatched to a function that will read the fields and act
