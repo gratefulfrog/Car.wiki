@@ -1,6 +1,6 @@
 OSC Messaging over Serial
 
-Processing sends and OSC message.
+Processing sends an OSC message.
 * device = new Serial(this, portName, 115200);
 * Message object is created
 * field values are added
