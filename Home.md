@@ -4,6 +4,8 @@ Welcome to the Car wiki!
 
 Check it out! I can [drive like a blonde](https://youtu.be/xelwF6b5t9E)!
 
+And I got [OSC over Serial](OSC_over_Serial) to work!
+
 See the [status page](status) for more details.
 
 # ToDo
