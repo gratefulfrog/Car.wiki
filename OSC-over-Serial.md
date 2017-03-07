@@ -1,5 +1,7 @@
 # Processing on [Linux over USB](https://github.com/gratefulfrog/Car/tree/master/Arduino/Tests_and_Old/OSCExperimants/SimpleOSCWriteToSerial) OSC Messaging over Serial
 
+OSC over Serial uses the [Serial Line Prototocol](https://en.m.wikipedia.org/wiki/Serial_Line_Internet_Protocol).
+
 Processing sends an OSC message.
 * device = new Serial(this, portName, 115200);
 * Message object is created
