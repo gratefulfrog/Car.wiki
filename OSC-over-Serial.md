@@ -1,3 +1,8 @@
+# Remote Control: Android->OSC-SLIP->Bluetooth->OSC->Arduino
+  * [Android code]()
+  * [Arduino code](https://github.com/gratefulfrog/Car/tree/master/Arduino/CarMA)
+
+
 # Processing on [Linux over USB](https://github.com/gratefulfrog/Car/tree/master/Arduino/Tests_and_Old/OSCExperimants/SimpleOSCWriteToSerial) OSC Messaging over Serial
 
 OSC over Serial uses the [Serial Line Prototocol](https://en.m.wikipedia.org/wiki/Serial_Line_Internet_Protocol).
