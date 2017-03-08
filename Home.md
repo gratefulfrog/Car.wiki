@@ -4,7 +4,7 @@ Welcome to the Car wiki!
 
 Check it out! I can [drive like a blonde](https://youtu.be/xelwF6b5t9E)!
 
-And I got [OSC over Serial](OSC over Serial) to work!
+And I got [OSC over Serial](OSC over Serial) to work!  And created an Android app to control the speed and servo angle of an Arduino via Bluetooth carrying OSC over SLIP !!
 
 See the [status page](status) for more details.
 
