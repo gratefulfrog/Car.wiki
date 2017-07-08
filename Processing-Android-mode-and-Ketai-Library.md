@@ -1,7 +1,7 @@
 I come back to the Ketai library after 3 years of absence and see that it is still not well documented.  The so-called documentation, the e-book Rapid Android Development is hardly up to date and the example code mostly does not run as it is presented.
 
 # Reference links:
-* [Keati Page](http://ketai.org/)
+* [Ketai Page](http://ketai.org/)
 * [Android Mode for Processing](http://android.processing.org/)
 * [Rapid Android Devt.](https://www.mobileprocessing.org/): lots of stuff is out of date, or simply wrong, but still useful as an overview/introduction. If only the code worked better...
 
